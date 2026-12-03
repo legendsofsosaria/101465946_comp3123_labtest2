@@ -15,6 +15,11 @@ Then, to run the server run:
 npm run dev
 ```
 
+Put API key in .env in the root directory as:
+```aiignore
+API_KEY={YOUR KEY HERE}
+```
+
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 

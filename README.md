@@ -22,4 +22,9 @@ API_KEY={YOUR KEY HERE}
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+[Vercel Link](https://101465946-comp3123-labtest2.vercel.app/)
 
+![Dark Mode](./public/DarkMode.png)
+![Light Mode](./public/LightMode.png)
+![Postman](./public/Postman.png)
+![Vercel](./public/Vercel.png)

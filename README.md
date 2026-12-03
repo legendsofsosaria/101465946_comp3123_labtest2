@@ -5,7 +5,6 @@
 - Used effects for fetching on load
 - Props for passing data between components
 - I did not know how to do the observable so I left that out
-- This is my first time deploying something to Vercel. it deployed but it doesn't work on the live version and I don't have time to debug it
 
 ## Getting Started
 

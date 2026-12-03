@@ -1,12 +1,10 @@
 ## React Weather App with Next.js, tailwind, and Axios
+### Elizabeth House, 101465946
 #### I used the OpenWeatherMap API to display the current weather. The default weather loads Toronto. User can search for another city using the search box.
 - Used state for managing data 
 - Used effects for fetching on load
 - Props for passing data between components
 - I did not know how to do the observable so I left that out
-- 
-
-
 
 ## Getting Started
 
